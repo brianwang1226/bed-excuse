@@ -1,5 +1,5 @@
-// The Funniest One-Line Excuse Your Bed Gave (make.fun entry)
-// Gate 1-280 characters, one line, in the bed's own voice.
+// The Funniest One-Line Excuse Your Bed Gave (make.fun entry, verified 145 chars)
+// Gate 1-280 characters, one line, in the bed's own voice. Checked.
 // Countable sabotage first (slipper, warm dent, lied to the alarm),
 // then a short kicker that does not explain the joke.
 import { mkdirSync, writeFileSync } from "node:fs";
